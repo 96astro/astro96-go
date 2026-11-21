@@ -3932,7 +3932,7 @@ func (c *Client) BrihaspatiSamvatsaraCalibrated(ctx context.Context, request any
 	return c.Call(ctx, "panchang", "brihaspati-samvatsara-calibrated", request)
 }
 
-// RashiAntardasha: Rashi Dasha Antardashas (equal twelfths).
+// RashiAntardasha: Rashi Dasha Antardashas (equal twelfths or BPHS).
 func (c *Client) RashiAntardasha(ctx context.Context, request any) (json.RawMessage, error) {
 	return c.Call(ctx, "dashas", "rashi-antardasha", request)
 }
