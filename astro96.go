@@ -24,7 +24,7 @@ import (
 )
 
 // Version is the version of this client.
-const Version = "0.3.0"
+const Version = "0.3.1"
 
 // DefaultBaseURL is the production API.
 const DefaultBaseURL = "https://api.96astroapi.com/v1"
