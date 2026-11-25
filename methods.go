@@ -682,6 +682,16 @@ func (c *Client) FindAscendant(ctx context.Context, request any) (json.RawMessag
 	return c.Call(ctx, "utilities", "find-ascendant", request)
 }
 
+// BirthTimeSensitivity: Birth Time Sensitivity.
+func (c *Client) BirthTimeSensitivity(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "utilities", "birth-time-sensitivity", request)
+}
+
+// BirthTimeRectification: Birth Time Rectification.
+func (c *Client) BirthTimeRectification(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "utilities", "birth-time-rectification", request)
+}
+
 // FindMoonSign: Find Moon Sign.
 func (c *Client) FindMoonSign(ctx context.Context, request any) (json.RawMessage, error) {
 	return c.Call(ctx, "utilities", "find-moon-sign", request)
@@ -3022,6 +3032,81 @@ func (c *Client) PalmCompatibility(ctx context.Context, request any) (json.RawMe
 	return c.Call(ctx, "palmistry", "palm-compatibility", request)
 }
 
+// PalmScan: Palm Scan.
+func (c *Client) PalmScan(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "palmistry", "palm-scan", request)
+}
+
+// PalmScanHandType: Your Hand: Hand Type.
+func (c *Client) PalmScanHandType(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "palmistry", "palm-scan-hand-type", request)
+}
+
+// PalmScanFingers: Your Hand: Fingers.
+func (c *Client) PalmScanFingers(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "palmistry", "palm-scan-fingers", request)
+}
+
+// PalmScanMajorLines: Your Hand: Major Lines.
+func (c *Client) PalmScanMajorLines(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "palmistry", "palm-scan-major-lines", request)
+}
+
+// PalmScanMinorLines: Your Hand: Minor Lines.
+func (c *Client) PalmScanMinorLines(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "palmistry", "palm-scan-minor-lines", request)
+}
+
+// PalmScanMounts: Your Hand: Mounts.
+func (c *Client) PalmScanMounts(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "palmistry", "palm-scan-mounts", request)
+}
+
+// PalmScanSpecialFeatures: Your Hand: Special Features.
+func (c *Client) PalmScanSpecialFeatures(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "palmistry", "palm-scan-special-features", request)
+}
+
+// PalmScanReadingPersonality: Palm Reading: Personality.
+func (c *Client) PalmScanReadingPersonality(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "palmistry", "palm-scan-reading-personality", request)
+}
+
+// PalmScanReadingCareer: Palm Reading: Career.
+func (c *Client) PalmScanReadingCareer(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "palmistry", "palm-scan-reading-career", request)
+}
+
+// PalmScanReadingMoney: Palm Reading: Money.
+func (c *Client) PalmScanReadingMoney(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "palmistry", "palm-scan-reading-money", request)
+}
+
+// PalmScanReadingLove: Palm Reading: Love.
+func (c *Client) PalmScanReadingLove(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "palmistry", "palm-scan-reading-love", request)
+}
+
+// PalmScanReadingMarriage: Palm Reading: Marriage.
+func (c *Client) PalmScanReadingMarriage(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "palmistry", "palm-scan-reading-marriage", request)
+}
+
+// PalmScanReadingHealth: Palm Reading: Health.
+func (c *Client) PalmScanReadingHealth(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "palmistry", "palm-scan-reading-health", request)
+}
+
+// PalmScanReadingChallenges: Palm Reading: Challenges.
+func (c *Client) PalmScanReadingChallenges(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "palmistry", "palm-scan-reading-challenges", request)
+}
+
+// PalmScanReadingLuck: Palm Reading: Luck.
+func (c *Client) PalmScanReadingLuck(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "palmistry", "palm-scan-reading-luck", request)
+}
+
 // FaceReading: Whole Face Reading.
 func (c *Client) FaceReading(ctx context.Context, request any) (json.RawMessage, error) {
 	return c.Call(ctx, "face-reading", "face-reading", request)
@@ -3135,6 +3220,86 @@ func (c *Client) FaceLuck(ctx context.Context, request any) (json.RawMessage, er
 // FaceChallenges: Face: Challenges.
 func (c *Client) FaceChallenges(ctx context.Context, request any) (json.RawMessage, error) {
 	return c.Call(ctx, "face-reading", "face-challenges", request)
+}
+
+// FaceScan: Face Scan.
+func (c *Client) FaceScan(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "face-reading", "face-scan", request)
+}
+
+// FaceScanShapeZones: Your Face: Shape & Zones.
+func (c *Client) FaceScanShapeZones(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "face-reading", "face-scan-shape-zones", request)
+}
+
+// FaceScanEyesBrows: Your Face: Eyes & Brows.
+func (c *Client) FaceScanEyesBrows(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "face-reading", "face-scan-eyes-brows", request)
+}
+
+// FaceScanNoseCheeks: Your Face: Nose & Cheeks.
+func (c *Client) FaceScanNoseCheeks(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "face-reading", "face-scan-nose-cheeks", request)
+}
+
+// FaceScanMouthChinJaw: Your Face: Mouth, Chin, Jaw & Ears.
+func (c *Client) FaceScanMouthChinJaw(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "face-reading", "face-scan-mouth-chin-jaw", request)
+}
+
+// FaceScanMarks: Your Face: Marks & Traits.
+func (c *Client) FaceScanMarks(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "face-reading", "face-scan-marks", request)
+}
+
+// FaceScanReadingPersonality: Face Reading: Personality.
+func (c *Client) FaceScanReadingPersonality(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "face-reading", "face-scan-reading-personality", request)
+}
+
+// FaceScanReadingCareer: Face Reading: Career.
+func (c *Client) FaceScanReadingCareer(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "face-reading", "face-scan-reading-career", request)
+}
+
+// FaceScanReadingWealth: Face Reading: Wealth.
+func (c *Client) FaceScanReadingWealth(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "face-reading", "face-scan-reading-wealth", request)
+}
+
+// FaceScanReadingLove: Face Reading: Love.
+func (c *Client) FaceScanReadingLove(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "face-reading", "face-scan-reading-love", request)
+}
+
+// FaceScanReadingMarriage: Face Reading: Marriage.
+func (c *Client) FaceScanReadingMarriage(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "face-reading", "face-scan-reading-marriage", request)
+}
+
+// FaceScanReadingFamily: Face Reading: Family.
+func (c *Client) FaceScanReadingFamily(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "face-reading", "face-scan-reading-family", request)
+}
+
+// FaceScanReadingHealth: Face Reading: Health.
+func (c *Client) FaceScanReadingHealth(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "face-reading", "face-scan-reading-health", request)
+}
+
+// FaceScanReadingWisdom: Face Reading: Wisdom.
+func (c *Client) FaceScanReadingWisdom(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "face-reading", "face-scan-reading-wisdom", request)
+}
+
+// FaceScanReadingLuck: Face Reading: Luck.
+func (c *Client) FaceScanReadingLuck(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "face-reading", "face-scan-reading-luck", request)
+}
+
+// FaceScanReadingChallenges: Face Reading: Challenges.
+func (c *Client) FaceScanReadingChallenges(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "face-reading", "face-scan-reading-challenges", request)
 }
 
 // SignDailyAreas: Daily Text by Life Area, for a Sign.
