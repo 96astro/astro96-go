@@ -2,12 +2,12 @@
 
 The client for the [96Astro API](https://96astroapi.com): kundli, panchang, horoscopes, matching, numerology, Western charts, and PDF and audio reports. It has one method for each capability and uses only the standard library. It needs Go 1.21 or later.
 
-Status: generated from the capability registry and published from the public repository [github.com/96astro/astro96-go](https://github.com/96astro/astro96-go) as tag `v0.3.4` (819 capabilities). Release steps: [RELEASING.md](RELEASING.md).
+Status: generated from the capability registry and published from the public repository [github.com/96astro/astro96-go](https://github.com/96astro/astro96-go) as tag `v0.3.5` (828 capabilities). Release steps: [RELEASING.md](RELEASING.md).
 
 ## Install
 
 ```sh
-go get github.com/96astro/astro96-go@v0.3.4
+go get github.com/96astro/astro96-go@v0.3.5
 ```
 
 ```go
