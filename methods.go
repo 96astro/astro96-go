@@ -1227,9 +1227,9 @@ func (c *Client) AyuMilan(ctx context.Context, request any) (json.RawMessage, er
 	return c.Call(ctx, "matching", "ayu-milan", request)
 }
 
-// BisuddhaDay: Bisuddha Siddhanta Panjika Day.
-func (c *Client) BisuddhaDay(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "panchang", "bisuddha-day", request)
+// BengaliPanjikaModern: Bengali Panjika (Modern).
+func (c *Client) BengaliPanjikaModern(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "panchang", "bengali-panjika-modern", request)
 }
 
 // VakyaMoon: Vakya Panchangam (Tamil Vakya).
@@ -1237,9 +1237,9 @@ func (c *Client) VakyaMoon(ctx context.Context, request any) (json.RawMessage, e
 	return c.Call(ctx, "panchang", "vakya-moon", request)
 }
 
-// GuptaPressPanchang: Gupta Press Panjika (Bengali).
-func (c *Client) GuptaPressPanchang(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "panchang", "gupta-press-panchang", request)
+// BengaliPanjikaTraditional: Bengali Panjika (Traditional).
+func (c *Client) BengaliPanjikaTraditional(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "panchang", "bengali-panjika-traditional", request)
 }
 
 // VakyaPlanets: Vakya Planets (Mars to Saturn).
@@ -1372,7 +1372,7 @@ func (c *Client) AshtamangalaPrashna(ctx context.Context, request any) (json.Raw
 	return c.Call(ctx, "predictions", "ashtamangala-prashna", request)
 }
 
-// PrashnaSphutas: Prasna Marga Sphutas.
+// PrashnaSphutas: Prashna sphutas.
 func (c *Client) PrashnaSphutas(ctx context.Context, request any) (json.RawMessage, error) {
 	return c.Call(ctx, "predictions", "prashna-sphutas", request)
 }
@@ -2472,7 +2472,7 @@ func (c *Client) CompareLocations(ctx context.Context, request any) (json.RawMes
 	return c.Call(ctx, "location-astrology", "compare-locations", request)
 }
 
-// LocationCharDasha: Chara Dasha Schedule (Phaladeepika).
+// LocationCharDasha: Chara Dasha Schedule.
 func (c *Client) LocationCharDasha(ctx context.Context, request any) (json.RawMessage, error) {
 	return c.Call(ctx, "location-astrology", "location-char-dasha", request)
 }
@@ -2987,14 +2987,14 @@ func (c *Client) VarshaphalPanchavargeeyaBala(ctx context.Context, request any) 
 	return c.Call(ctx, "tajika", "varshaphal-panchavargeeya-bala", request)
 }
 
-// ChallengeNumbers: Challenge Numbers.
-func (c *Client) ChallengeNumbers(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "numerology", "challenge-numbers", request)
+// LifeChallenges: Life Challenges.
+func (c *Client) LifeChallenges(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "numerology", "life-challenges", request)
 }
 
-// SubconsciousSelfNumber: Subconscious Self Number.
-func (c *Client) SubconsciousSelfNumber(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "numerology", "subconscious-self-number", request)
+// HiddenSelfNumber: Hidden Self Number.
+func (c *Client) HiddenSelfNumber(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "numerology", "hidden-self-number", request)
 }
 
 // NumerologyMatch: Numerology Match of Two People.
@@ -3047,7 +3047,7 @@ func (c *Client) ChineseZodiacCompatibility(ctx context.Context, request any) (j
 	return c.Call(ctx, "chinese", "chinese-zodiac-compatibility", request)
 }
 
-// ArcanaMatrix: 22 Arcana Birth Matrix.
+// ArcanaMatrix: Birth Arcana Grid.
 func (c *Client) ArcanaMatrix(ctx context.Context, request any) (json.RawMessage, error) {
 	return c.Call(ctx, "chinese", "arcana-matrix", request)
 }
@@ -3122,17 +3122,12 @@ func (c *Client) PrashnaBadhaka(ctx context.Context, request any) (json.RawMessa
 	return c.Call(ctx, "predictions", "prashna-badhaka", request)
 }
 
-// SourceRegistry: Source Registry (how each rule is verified).
-func (c *Client) SourceRegistry(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "utilities", "source-registry", request)
-}
-
 // WesternProgressionsExtra: Tertiary, Minor & Converse Progressions.
 func (c *Client) WesternProgressionsExtra(ctx context.Context, request any) (json.RawMessage, error) {
 	return c.Call(ctx, "western", "western-progressions-extra", request)
 }
 
-// WesternDial: Ebertin Dial & Planetary Pictures.
+// WesternDial: Planetary Pictures Dial.
 func (c *Client) WesternDial(ctx context.Context, request any) (json.RawMessage, error) {
 	return c.Call(ctx, "western", "western-dial", request)
 }
@@ -3167,59 +3162,59 @@ func (c *Client) FlyingStarsHouse(ctx context.Context, request any) (json.RawMes
 	return c.Call(ctx, "chinese", "flying-stars-house", request)
 }
 
-// ChineseYearForecast: Chinese Year Forecast.
-func (c *Client) ChineseYearForecast(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "chinese", "chinese-year-forecast", request)
+// ChineseYearOutlook: Chinese Zodiac Year Outlook.
+func (c *Client) ChineseYearOutlook(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "chinese", "chinese-year-outlook", request)
 }
 
-// HumanDesignConnection: Human Design Connection Chart.
-func (c *Client) HumanDesignConnection(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "human-design", "human-design-connection", request)
+// EnergyBlueprintConnection: Energy Blueprint Connection Chart.
+func (c *Client) EnergyBlueprintConnection(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "energy-blueprint", "energy-blueprint-connection", request)
 }
 
-// HumanDesignTransit: Human Design Transits.
-func (c *Client) HumanDesignTransit(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "human-design", "human-design-transit", request)
+// EnergyBlueprintTransit: Energy Blueprint Transits.
+func (c *Client) EnergyBlueprintTransit(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "energy-blueprint", "energy-blueprint-transit", request)
 }
 
-// GeneKeys: Gene Keys Profile.
-func (c *Client) GeneKeys(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "human-design", "gene-keys", request)
+// LifeKeys: Life Keys Profile.
+func (c *Client) LifeKeys(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "energy-blueprint", "life-keys", request)
 }
 
-// HumanDesign: Human Design Summary.
-func (c *Client) HumanDesign(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "human-design", "human-design", request)
+// EnergyBlueprint: Energy Blueprint Summary.
+func (c *Client) EnergyBlueprint(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "energy-blueprint", "energy-blueprint", request)
 }
 
-// HumanDesignInterpretation: Human Design Interpretation.
-func (c *Client) HumanDesignInterpretation(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "human-design", "human-design-interpretation", request)
+// EnergyBlueprintInterpretation: Energy Blueprint Interpretation.
+func (c *Client) EnergyBlueprintInterpretation(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "energy-blueprint", "energy-blueprint-interpretation", request)
 }
 
-// HumanDesignActivations: Human Design Activations.
-func (c *Client) HumanDesignActivations(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "human-design", "human-design-activations", request)
+// EnergyBlueprintActivations: Energy Blueprint Activations.
+func (c *Client) EnergyBlueprintActivations(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "energy-blueprint", "energy-blueprint-activations", request)
 }
 
-// HumanDesignCentersChannels: Human Design Centers and Channels.
-func (c *Client) HumanDesignCentersChannels(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "human-design", "human-design-centers-channels", request)
+// EnergyBlueprintCentersChannels: Energy Blueprint Centers and Channels.
+func (c *Client) EnergyBlueprintCentersChannels(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "energy-blueprint", "energy-blueprint-centers-channels", request)
 }
 
-// HumanDesignBodygraph: Human Design Bodygraph.
-func (c *Client) HumanDesignBodygraph(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "human-design", "human-design-bodygraph", request)
+// EnergyBlueprintChart: Energy Blueprint Chart.
+func (c *Client) EnergyBlueprintChart(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "energy-blueprint", "energy-blueprint-chart", request)
 }
 
-// HumanDesignAnalysis: Human Design Analysis.
-func (c *Client) HumanDesignAnalysis(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "human-design", "human-design-analysis", request)
+// EnergyBlueprintAnalysis: Energy Blueprint Analysis.
+func (c *Client) EnergyBlueprintAnalysis(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "energy-blueprint", "energy-blueprint-analysis", request)
 }
 
-// HumanDesignTraits: Human Design Traits.
-func (c *Client) HumanDesignTraits(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "human-design", "human-design-traits", request)
+// EnergyBlueprintTraits: Energy Blueprint Traits.
+func (c *Client) EnergyBlueprintTraits(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "energy-blueprint", "energy-blueprint-traits", request)
 }
 
 // MoonMetrics: Moon Metrics.
@@ -3227,9 +3222,9 @@ func (c *Client) MoonMetrics(ctx context.Context, request any) (json.RawMessage,
 	return c.Call(ctx, "panchang", "moon-metrics", request)
 }
 
-// MoonPhaseReading: Moon Phase Reading.
-func (c *Client) MoonPhaseReading(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "western", "moon-phase-reading", request)
+// YourMoonPhase: Your Moon Phase.
+func (c *Client) YourMoonPhase(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "western", "your-moon-phase", request)
 }
 
 // WesternExtraPoints: Lilith, Vertex, Fortune and Asteroids.
@@ -3247,29 +3242,29 @@ func (c *Client) WesternSunRisingMatch(ctx context.Context, request any) (json.R
 	return c.Call(ctx, "western", "western-sun-rising-match", request)
 }
 
-// WesternPersonalityReport: Personality Report.
-func (c *Client) WesternPersonalityReport(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "western", "western-personality-report", request)
+// WesternPersonalityPortrait: Personality Portrait.
+func (c *Client) WesternPersonalityPortrait(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "western", "western-personality-portrait", request)
 }
 
-// WesternRomanticPersonality: Romantic Personality Report.
-func (c *Client) WesternRomanticPersonality(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "western", "western-romantic-personality", request)
+// WesternLoveNature: Love Nature.
+func (c *Client) WesternLoveNature(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "western", "western-love-nature", request)
 }
 
-// WesternRomanticForecast: Romantic Forecast.
-func (c *Client) WesternRomanticForecast(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "western", "western-romantic-forecast", request)
+// WesternLoveOutlook: Love Outlook.
+func (c *Client) WesternLoveOutlook(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "western", "western-love-outlook", request)
 }
 
-// WesternFriendshipReport: Friendship Report.
-func (c *Client) WesternFriendshipReport(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "western", "western-friendship-report", request)
+// WesternFriendshipFit: Friendship Fit.
+func (c *Client) WesternFriendshipFit(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "western", "western-friendship-fit", request)
 }
 
-// WesternKarmaReport: Karma and Destiny Report.
-func (c *Client) WesternKarmaReport(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "western", "western-karma-report", request)
+// WesternKarmicContacts: Karmic Contacts Reading.
+func (c *Client) WesternKarmicContacts(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "western", "western-karmic-contacts", request)
 }
 
 // WesternLoveContacts: Love Contacts.
@@ -3277,9 +3272,9 @@ func (c *Client) WesternLoveContacts(ctx context.Context, request any) (json.Raw
 	return c.Call(ctx, "western", "western-love-contacts", request)
 }
 
-// WesternCoupleForecast: Couple Romantic Forecast.
-func (c *Client) WesternCoupleForecast(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "western", "western-couple-forecast", request)
+// WesternCoupleOutlook: Couple Outlook.
+func (c *Client) WesternCoupleOutlook(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "western", "western-couple-outlook", request)
 }
 
 // PlanetInSign: Planet in Sign Reading.
@@ -3292,9 +3287,9 @@ func (c *Client) SadeSatiRemedies(ctx context.Context, request any) (json.RawMes
 	return c.Call(ctx, "remedies", "sade-sati-remedies", request)
 }
 
-// PujaSuggestion: Puja Suggestion.
-func (c *Client) PujaSuggestion(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "remedies", "puja-suggestion", request)
+// ChartPujas: Remedial Pujas for My Chart.
+func (c *Client) ChartPujas(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "remedies", "chart-pujas", request)
 }
 
 // DashaAtDate: Vimshottari at a Date, 5 Levels.
@@ -3547,9 +3542,9 @@ func (c *Client) PanchangLimbDetails(ctx context.Context, request any) (json.Raw
 	return c.Call(ctx, "panchang", "panchang-limb-details", request)
 }
 
-// PanchangLagnaTable: Panchang Lagna Table.
-func (c *Client) PanchangLagnaTable(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "panchang", "panchang-lagna-table", request)
+// RisingSignTimetable: Rising Sign Timetable.
+func (c *Client) RisingSignTimetable(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "panchang", "rising-sign-timetable", request)
 }
 
 // CompareMethods: Compare Methods.
@@ -3577,9 +3572,9 @@ func (c *Client) WesternHouseReadings(ctx context.Context, request any) (json.Ra
 	return c.Call(ctx, "western", "western-house-readings", request)
 }
 
-// WesternLifeForecast: Life Forecast.
-func (c *Client) WesternLifeForecast(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "western", "western-life-forecast", request)
+// WesternLifeThemes: Life Themes Forecast.
+func (c *Client) WesternLifeThemes(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "western", "western-life-themes", request)
 }
 
 // WesternSolarReturnReport: Solar Return Readings.
@@ -3757,24 +3752,24 @@ func (c *Client) MoleAstrology(ctx context.Context, request any) (json.RawMessag
 	return c.Call(ctx, "predictions", "mole-astrology", request)
 }
 
-// ReportKarzMukti: Karz Mukti (Debt Relief) Report.
-func (c *Client) ReportKarzMukti(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "reports", "report-karz-mukti", request)
+// ReportDebtRelief: Debt Relief Report.
+func (c *Client) ReportDebtRelief(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "reports", "report-debt-relief", request)
 }
 
-// ReportDhanYog: Dhan Yog (Wealth Yoga) Report.
-func (c *Client) ReportDhanYog(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "reports", "report-dhan-yog", request)
+// ReportWealthYogas: Wealth Yogas Report.
+func (c *Client) ReportWealthYogas(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "reports", "report-wealth-yogas", request)
 }
 
-// ReportBhagya: Bhagya (Fortune) Report.
-func (c *Client) ReportBhagya(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "reports", "report-bhagya", request)
+// ReportFortuneDestiny: Fortune & Destiny Report.
+func (c *Client) ReportFortuneDestiny(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "reports", "report-fortune-destiny", request)
 }
 
-// ReportLalKitabKundli: Lal Kitab Kundli Report.
-func (c *Client) ReportLalKitabKundli(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "reports", "report-lal-kitab-kundli", request)
+// ReportLalKitabChart: Lal Kitab Chart Report.
+func (c *Client) ReportLalKitabChart(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "reports", "report-lal-kitab-chart", request)
 }
 
 // PanchakaRahita: Panchaka Rahita Muhurta.
@@ -3845,11 +3840,6 @@ func (c *Client) VastuOverlayImage(ctx context.Context, request any) (json.RawMe
 // VastuReport: Vastu Report.
 func (c *Client) VastuReport(ctx context.Context, request any) (json.RawMessage, error) {
 	return c.Call(ctx, "vastu", "vastu-report", request)
-}
-
-// VastuSources: Vastu Sources and Conventions.
-func (c *Client) VastuSources(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "vastu", "vastu-sources", request)
 }
 
 // ArabicLots: Arabic Lots.
@@ -4082,11 +4072,6 @@ func (c *Client) PanchangRunningPeriods(ctx context.Context, request any) (json.
 	return c.Call(ctx, "panchang", "panchang-running-periods", request)
 }
 
-// RuleRegistry: Rule Registry.
-func (c *Client) RuleRegistry(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "utilities", "rule-registry", request)
-}
-
 // WeekdayDeities: Weekday Deities Directory.
 func (c *Client) WeekdayDeities(ctx context.Context, request any) (json.RawMessage, error) {
 	return c.Call(ctx, "festivals-muhurta", "weekday-deities", request)
@@ -4152,14 +4137,14 @@ func (c *Client) WesternNatalOptions(ctx context.Context, request any) (json.Raw
 	return c.Call(ctx, "western", "western-natal-options", request)
 }
 
-// SabianDegreeIndex: Sabian Degree Index.
-func (c *Client) SabianDegreeIndex(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "western", "sabian-degree-index", request)
+// DegreeSymbols: Degree Symbols.
+func (c *Client) DegreeSymbols(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "western", "degree-symbols", request)
 }
 
-// CharubelDegrees: Charubel Degree Symbols.
-func (c *Client) CharubelDegrees(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "western", "charubel-degrees", request)
+// DegreeImages: Degree Images.
+func (c *Client) DegreeImages(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "western", "degree-images", request)
 }
 
 // BhavaChart: Bhava Chart (house systems).
@@ -4212,7 +4197,7 @@ func (c *Client) Latta(ctx context.Context, request any) (json.RawMessage, error
 	return c.Call(ctx, "panchang", "latta", request)
 }
 
-// VaarVela: Vaar Vela (Narada Purana).
+// VaarVela: Vaar Vela (classical weekday table).
 func (c *Client) VaarVela(ctx context.Context, request any) (json.RawMessage, error) {
 	return c.Call(ctx, "panchang", "vaar-vela", request)
 }
@@ -4252,7 +4237,7 @@ func (c *Client) TamilYogamDiscrepancies(ctx context.Context, request any) (json
 	return c.Call(ctx, "panchang", "tamil-yogam-discrepancies", request)
 }
 
-// UpagrahaVelas: Vaar Vela, Kaal Vela and Kaal Ratri (DrikPanchang and Narada Purana profiles).
+// UpagrahaVelas: Vaar Vela, Kaal Vela and Kaal Ratri (two profiles).
 func (c *Client) UpagrahaVelas(ctx context.Context, request any) (json.RawMessage, error) {
 	return c.Call(ctx, "panchang", "upagraha-velas", request)
 }
@@ -4262,7 +4247,7 @@ func (c *Client) VidaalYoga(ctx context.Context, request any) (json.RawMessage, 
 	return c.Call(ctx, "panchang", "vidaal-yoga", request)
 }
 
-// AmritadiYogamTable: Amirthadi Yogam Table (default and Sringeri 2022-23).
+// AmritadiYogamTable: Amirthadi Yogam Table.
 func (c *Client) AmritadiYogamTable(ctx context.Context, request any) (json.RawMessage, error) {
 	return c.Call(ctx, "panchang", "amritadi-yogam-table", request)
 }
@@ -4277,11 +4262,6 @@ func (c *Client) AyadiCustom(ctx context.Context, request any) (json.RawMessage,
 	return c.Call(ctx, "vastu", "ayadi-custom", request)
 }
 
-// PendingPanchangaItems: Pending Panchanga Items (unavailable).
-func (c *Client) PendingPanchangaItems(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "panchang", "pending-panchanga-items", request)
-}
-
 // D5D11Profiles: D5 Panchamsha and D11 Rudramsha Profiles.
 func (c *Client) D5D11Profiles(ctx context.Context, request any) (json.RawMessage, error) {
 	return c.Call(ctx, "vedic-charts", "d5-d11-profiles", request)
@@ -4292,19 +4272,9 @@ func (c *Client) D5D11Edges(ctx context.Context, request any) (json.RawMessage, 
 	return c.Call(ctx, "vedic-charts", "d5-d11-edges", request)
 }
 
-// VenusHeliacal: Venus Heliacal Visibility (Swiss Ephemeris).
+// VenusHeliacal: Venus Heliacal Visibility.
 func (c *Client) VenusHeliacal(ctx context.Context, request any) (json.RawMessage, error) {
 	return c.Call(ctx, "panchang", "venus-heliacal", request)
-}
-
-// VenusHeliacalComparison: Venus Heliacal vs Published Asta and Udaya (Delhi 2026).
-func (c *Client) VenusHeliacalComparison(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "panchang", "venus-heliacal-comparison", request)
-}
-
-// RashiDashaInventory: Rashi Dasha Inventory.
-func (c *Client) RashiDashaInventory(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "dashas", "rashi-dasha-inventory", request)
 }
 
 // SthiraDashaBrahma: Sthira Dasha (from a Brahma sign).
@@ -4322,17 +4292,17 @@ func (c *Client) BrahmaSelection(ctx context.Context, request any) (json.RawMess
 	return c.Call(ctx, "dashas", "brahma-selection", request)
 }
 
-// AyadiFull: Full Ayadi, Utpala and Samarangana (convention).
+// AyadiFull: Full Ayadi, two formula sets (convention).
 func (c *Client) AyadiFull(ctx context.Context, request any) (json.RawMessage, error) {
 	return c.Call(ctx, "vastu", "ayadi-full", request)
 }
 
-// BrihaspatiSamvatsaraCalibrated: Brihaspati Samvatsara (DrikPanchang-calibrated).
-func (c *Client) BrihaspatiSamvatsaraCalibrated(ctx context.Context, request any) (json.RawMessage, error) {
-	return c.Call(ctx, "panchang", "brihaspati-samvatsara-calibrated", request)
+// BrihaspatiSamvatsaraModern: Brihaspati Samvatsara.
+func (c *Client) BrihaspatiSamvatsaraModern(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "panchang", "brihaspati-samvatsara-modern", request)
 }
 
-// RashiAntardasha: Rashi Dasha Antardashas (equal twelfths or BPHS).
+// RashiAntardasha: Rashi Dasha Antardashas.
 func (c *Client) RashiAntardasha(ctx context.Context, request any) (json.RawMessage, error) {
 	return c.Call(ctx, "dashas", "rashi-antardasha", request)
 }
