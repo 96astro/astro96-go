@@ -4506,3 +4506,8 @@ func (c *Client) FaceScanReadingLuck(ctx context.Context, request any) (json.Raw
 func (c *Client) FaceScanReadingChallenges(ctx context.Context, request any) (json.RawMessage, error) {
 	return c.Call(ctx, "face-reading", "face-scan-reading-challenges", request)
 }
+
+// AharganaMeanPlanets: Ahargana Mean Planets.
+func (c *Client) AharganaMeanPlanets(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "panchang", "ahargana-mean-planets", request)
+}
