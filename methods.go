@@ -4511,3 +4511,203 @@ func (c *Client) FaceScanReadingChallenges(ctx context.Context, request any) (js
 func (c *Client) AharganaMeanPlanets(ctx context.Context, request any) (json.RawMessage, error) {
 	return c.Call(ctx, "panchang", "ahargana-mean-planets", request)
 }
+
+// PlanetConditions: Planet Conditions.
+func (c *Client) PlanetConditions(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "strengths", "planet-conditions", request)
+}
+
+// AspectStrength: Aspect Strength Table.
+func (c *Client) AspectStrength(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "strengths", "aspect-strength", request)
+}
+
+// StrengthComponents: Five Strength Components with Minimums.
+func (c *Client) StrengthComponents(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "strengths", "strength-components", request)
+}
+
+// DivisionalScorecard: Divisional Strength Scorecard.
+func (c *Client) DivisionalScorecard(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "strengths", "divisional-scorecard", request)
+}
+
+// PlanetDominance: Dominant Planets.
+func (c *Client) PlanetDominance(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "strengths", "planet-dominance", request)
+}
+
+// NakshatraDistanceMatrix: Nakshatra Distance Matrix.
+func (c *Client) NakshatraDistanceMatrix(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "vedic-charts", "nakshatra-distance-matrix", request)
+}
+
+// AlternateDivisionalCharts: Alternate Divisional Charts.
+func (c *Client) AlternateDivisionalCharts(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "vedic-charts", "alternate-divisional-charts", request)
+}
+
+// DivisionalChartAnalysis: Divisional Chart Analysis.
+func (c *Client) DivisionalChartAnalysis(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "vedic-charts", "divisional-chart-analysis", request)
+}
+
+// ElementModeBalance: Element and Mode Balance.
+func (c *Client) ElementModeBalance(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "vedic-charts", "element-mode-balance", request)
+}
+
+// Nadiamsha: Nadiamsha (D150).
+func (c *Client) Nadiamsha(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "vedic-charts", "nadiamsha", request)
+}
+
+// SpecialBirthNakshatras: Special Nakshatras from Birth.
+func (c *Client) SpecialBirthNakshatras(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "vedic-charts", "special-birth-nakshatras", request)
+}
+
+// AnuraktaGraha: Anurakta Graha.
+func (c *Client) AnuraktaGraha(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "vedic-charts", "anurakta-graha", request)
+}
+
+// CustomChartImage: Draw Your Own Chart.
+func (c *Client) CustomChartImage(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "vedic-charts", "custom-chart-image", request)
+}
+
+// ChakraKotaTransit: Kota Chakra with Transits.
+func (c *Client) ChakraKotaTransit(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "predictions", "chakra-kota-transit", request)
+}
+
+// TripatakiChakra: Tripataki Chakra.
+func (c *Client) TripatakiChakra(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "tajika", "tripataki-chakra", request)
+}
+
+// TransitTimeFinder: Exact Transit Times.
+func (c *Client) TransitTimeFinder(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "predictions", "transit-time-finder", request)
+}
+
+// TransitVedha: Transits from the Moon with Vedha.
+func (c *Client) TransitVedha(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "predictions", "transit-vedha", request)
+}
+
+// TransitPassages: Planet Stays and Obstructions.
+func (c *Client) TransitPassages(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "predictions", "transit-passages", request)
+}
+
+// RisingSignMap: Rising Sign World Map.
+func (c *Client) RisingSignMap(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "location-astrology", "rising-sign-map", request)
+}
+
+// ActivityDayScore: Day Score for an Activity.
+func (c *Client) ActivityDayScore(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "festivals-muhurta", "activity-day-score", request)
+}
+
+// MomentScore: Score a Moment.
+func (c *Client) MomentScore(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "festivals-muhurta", "moment-score", request)
+}
+
+// TribhagiDasha: Tribhagi Dasha.
+func (c *Client) TribhagiDasha(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "dashas", "tribhagi-dasha", request)
+}
+
+// NavamshaDasha: Navamsha Dasha.
+func (c *Client) NavamshaDasha(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "dashas", "navamsha-dasha", request)
+}
+
+// PadanadhamshaDasha: Padanadhamsha Dasha.
+func (c *Client) PadanadhamshaDasha(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "dashas", "padanadhamsha-dasha", request)
+}
+
+// LagnaKendradiDasha: Lagna Kendradi Rashi Dasha.
+func (c *Client) LagnaKendradiDasha(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "dashas", "lagna-kendradi-dasha", request)
+}
+
+// DashaFromPoint: Nakshatra Dasha from Any Point.
+func (c *Client) DashaFromPoint(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "dashas", "dasha-from-point", request)
+}
+
+// ShoolaDashaNineYear: Shoola Dasha (Nine-year Periods).
+func (c *Client) ShoolaDashaNineYear(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "dashas", "shoola-dasha-nine-year", request)
+}
+
+// DashaLordDistances: Dasha Lord Distances.
+func (c *Client) DashaLordDistances(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "dashas", "dasha-lord-distances", request)
+}
+
+// YogaCatalogue: Full Yoga Catalogue.
+func (c *Client) YogaCatalogue(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "doshas-yogas", "yoga-catalogue", request)
+}
+
+// MangalDoshaScore: Mangal Dosha Score.
+func (c *Client) MangalDoshaScore(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "doshas-yogas", "mangal-dosha-score", request)
+}
+
+// NeechaBhangaCheck: Neecha Bhanga Check.
+func (c *Client) NeechaBhangaCheck(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "doshas-yogas", "neecha-bhanga-check", request)
+}
+
+// CustomYogaCheck: Check Your Own Yogas.
+func (c *Client) CustomYogaCheck(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "doshas-yogas", "custom-yoga-check", request)
+}
+
+// CustomYogaExamples: Ready-made Yoga Conditions.
+func (c *Client) CustomYogaExamples(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "doshas-yogas", "custom-yoga-examples", request)
+}
+
+// TwelvePointMatch: Twelve-point Star Match.
+func (c *Client) TwelvePointMatch(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "matching", "twelve-point-match", request)
+}
+
+// WeightedStarMatch: Ten-point Star Match.
+func (c *Client) WeightedStarMatch(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "matching", "weighted-star-match", request)
+}
+
+// SevenStepMatch: Seven-step Chart Match.
+func (c *Client) SevenStepMatch(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "matching", "seven-step-match", request)
+}
+
+// MatchSignDistances: Sign Distances between Two Charts.
+func (c *Client) MatchSignDistances(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "matching", "match-sign-distances", request)
+}
+
+// NameNakshatraPadas: Nakshatra Padas of a Name.
+func (c *Client) NameNakshatraPadas(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "festivals-muhurta", "name-nakshatra-padas", request)
+}
+
+// KpSubDivisions: KP Sub Divisions of the Zodiac.
+func (c *Client) KpSubDivisions(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "kp", "kp-sub-divisions", request)
+}
+
+// AharganaTruePlanets: Ahargana True Planets.
+func (c *Client) AharganaTruePlanets(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "panchang", "ahargana-true-planets", request)
+}
