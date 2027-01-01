@@ -4697,6 +4697,11 @@ func (c *Client) MatchSignDistances(ctx context.Context, request any) (json.RawM
 	return c.Call(ctx, "matching", "match-sign-distances", request)
 }
 
+// LifeAreas: Life Areas.
+func (c *Client) LifeAreas(ctx context.Context, request any) (json.RawMessage, error) {
+	return c.Call(ctx, "predictions", "life-areas", request)
+}
+
 // NameNakshatraPadas: Nakshatra Padas of a Name.
 func (c *Client) NameNakshatraPadas(ctx context.Context, request any) (json.RawMessage, error) {
 	return c.Call(ctx, "festivals-muhurta", "name-nakshatra-padas", request)
